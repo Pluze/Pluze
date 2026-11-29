@@ -32,7 +32,7 @@
     <text x="542" y="205" font-size="16" text-anchor="end" fill="#a8bad3">Public merged PRs</text>
     <rect x="592" y="162" width="252" height="75" rx="12" fill="#15243b" stroke="#283c56"/>
     <path d="M593 183v33" stroke="#68d4ea" stroke-width="3" stroke-linecap="round"/>
-    <text x="608" y="208" font-size="30" font-weight="700" fill="#eff6ff">4</text>
+    <text x="608" y="208" font-size="30" font-weight="700" fill="#eff6ff">33</text>
     <text x="820" y="205" font-size="16" text-anchor="end" fill="#a8bad3">Goldbach desk points</text>
   </g>
   <rect x=".5" y=".5" width="879" height="265" rx="21.5" fill="none" stroke="#283c56"/>

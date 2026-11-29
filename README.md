@@ -3,7 +3,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/profile-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/profile-light.svg">
-  <img alt="Ziyu Zhu; 13 original projects; 111 public merged prs; 4 goldbach desk points" src="assets/profile-light.svg" width="880">
+  <img alt="Ziyu Zhu; 13 original projects; 111 public merged prs; 33 goldbach desk points" src="assets/profile-light.svg" width="880">
 </picture>
 
 BME PhD student @ Texas A&amp;M · Building research tools, scientific software, and things I find useful.
@@ -25,7 +25,7 @@ Most common primary languages in my public projects · `Python` · `C++` · `MAT
 
 | Accepted proofs | Adopted splits | Goldbach desk points |
 | ---: | ---: | ---: |
-| 1 | 1 | 4 |
+| 5 | 4 | 33 |
 
 [Goldbach contribution board](https://www.movan.tech/goldbach/#rankings) · [Verification records](https://www.movan.tech/goldbach/#records)
 
