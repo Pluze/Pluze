@@ -77,4 +77,4 @@ Most common primary languages in my public projects · `Python` · `C++` · `MAT
 
 ---
 
-Public data checked the week of 2026-11-23 (UTC). [Refresh workflow](https://github.com/Pluze/Pluze/actions/workflows/refresh-profile.yml)
+Public data checked the week of 2026-11-30 (UTC). [Refresh workflow](https://github.com/Pluze/Pluze/actions/workflows/refresh-profile.yml)
