@@ -14,10 +14,10 @@ Most common primary languages in my public projects · `Python` · `C++` · `MAT
 
 | Project | Stack | Overview |
 | --- | --- | --- |
+| [infinite-snake](https://github.com/Pluze/infinite-snake) | TypeScript | Classic Snake on a repeating torus: manual controls, adjustable respawning food, optional autoplay, and live statistics · [Website](https://pluze.github.io/infinite-snake/) |
 | [imenlarge](https://github.com/Pluze/imenlarge) | Python | A reference-guided image enlargement skill with visual feedback and multiscale consistency checks. |
 | [LabKit-MATLAB-Workbench](https://github.com/Pluze/LabKit-MATLAB-Workbench) | MATLAB | Make AI your lab’s MATLAB software engineer · [Website](https://pluze.github.io/LabKit-MATLAB-Workbench/) |
 | [fire-tv-tools](https://github.com/Pluze/fire-tv-tools) | Shell | ADB settings utility for TCL 55F35 Fire TV |
-| [infinite-snake](https://github.com/Pluze/infinite-snake) | TypeScript | Classic Snake on a repeating torus: manual controls, adjustable respawning food, optional autoplay, and live statistics · [Website](https://pluze.github.io/infinite-snake/) |
 | [pcb](https://github.com/Pluze/pcb) | Python | Reference and experimental KiCad PCB designs with reusable agent workflows |
 | [transcriber](https://github.com/Pluze/transcriber) | Swift | Standalone local high-fidelity transcription for macOS. |
 
