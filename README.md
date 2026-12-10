@@ -8,17 +8,17 @@ BME PhD student @ Texas A&amp;M · Building research tools, scientific software,
 
 | Date | Repository | Update |
 | :-- | :-- | :-- |
+| 2026-12-08 | [pcb](<https://github.com/Pluze/pcb>) | Repository update · [Browse changes](<https://github.com/Pluze/pcb/commits/main>) |
 | 2026-12-08 | [LabKit-MATLAB-Workbench](<https://github.com/Pluze/LabKit-MATLAB-Workbench>) | Release · [V9.1.0](<https://github.com/Pluze/LabKit-MATLAB-Workbench/releases/tag/v9.1.0>) |
 | 2026-12-03 | [infinite-snake](<https://github.com/Pluze/infinite-snake>) | Repository update · [Browse changes](<https://github.com/Pluze/infinite-snake/commits/main>) |
 | 2026-11-27 | [imenlarge](<https://github.com/Pluze/imenlarge>) | Release · [imenlarge 1.0.0](<https://github.com/Pluze/imenlarge/releases/tag/v1.0.0>) |
-| 2026-11-25 | [fire-tv-tools](<https://github.com/Pluze/fire-tv-tools>) | Repository update · [Browse changes](<https://github.com/Pluze/fire-tv-tools/commits/main>) |
 | 2026-11-10 | [transcriber](<https://github.com/Pluze/transcriber>) | Release · [v1.3.1](<https://github.com/Pluze/transcriber/releases/tag/v1.3.1>) |
 
 ## Public contributions
 
 Past year · **13 public repositories**
 
-**918** commits · **127** pull requests opened
+**919** commits · **127** pull requests opened
 
 Outside my repositories · [xFeny/UserScript](<https://github.com/xFeny/UserScript>)
 
