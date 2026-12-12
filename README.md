@@ -8,8 +8,8 @@ BME PhD student @ Texas A&amp;M · Building research tools, scientific software,
 
 | Date | Repository | Update |
 | :-- | :-- | :-- |
+| 2026-12-12 | [LabKit-MATLAB-Workbench](<https://github.com/Pluze/LabKit-MATLAB-Workbench>) | Merged PR · [docs: showcase LabKit Workbench Apps and scientific development](<https://github.com/Pluze/LabKit-MATLAB-Workbench/pull/127>) |
 | 2026-12-08 | [pcb](<https://github.com/Pluze/pcb>) | Repository update · [Browse changes](<https://github.com/Pluze/pcb/commits/main>) |
-| 2026-12-08 | [LabKit-MATLAB-Workbench](<https://github.com/Pluze/LabKit-MATLAB-Workbench>) | Release · [V9.1.0](<https://github.com/Pluze/LabKit-MATLAB-Workbench/releases/tag/v9.1.0>) |
 | 2026-12-03 | [infinite-snake](<https://github.com/Pluze/infinite-snake>) | Repository update · [Browse changes](<https://github.com/Pluze/infinite-snake/commits/main>) |
 | 2026-11-27 | [imenlarge](<https://github.com/Pluze/imenlarge>) | Release · [imenlarge 1.0.0](<https://github.com/Pluze/imenlarge/releases/tag/v1.0.0>) |
 | 2026-11-10 | [transcriber](<https://github.com/Pluze/transcriber>) | Release · [v1.3.1](<https://github.com/Pluze/transcriber/releases/tag/v1.3.1>) |
@@ -18,7 +18,7 @@ BME PhD student @ Texas A&amp;M · Building research tools, scientific software,
 
 Past year · **13 public repositories**
 
-**919** commits · **127** pull requests opened
+**922** commits · **130** pull requests opened
 
 Outside my repositories · [xFeny/UserScript](<https://github.com/xFeny/UserScript>)
 
@@ -33,7 +33,7 @@ Outside my repositories · [xFeny/UserScript](<https://github.com/xFeny/UserScri
 | [imenlarge](<https://github.com/Pluze/imenlarge>) | Python | A reference-guided image enlargement skill with visual feedback and multiscale consistency checks. |
 | [infinite-snake](<https://github.com/Pluze/infinite-snake>) | TypeScript | Classic Snake on a repeating torus: manual controls, adjustable respawning food, optional autoplay, and live statistics · [Demo](<https://pluze.github.io/infinite-snake/>) |
 | [lab-ops-scripts](<https://github.com/Pluze/lab-ops-scripts>) | PowerShell | — |
-| [LabKit-MATLAB-Workbench](<https://github.com/Pluze/LabKit-MATLAB-Workbench>) | MATLAB | Make AI your lab’s MATLAB software engineer · [Demo](<https://pluze.github.io/LabKit-MATLAB-Workbench/>) |
+| [LabKit-MATLAB-Workbench](<https://github.com/Pluze/LabKit-MATLAB-Workbench>) | MATLAB | LabKit Workbench — desktop Apps for laboratory measurement, signal and image analysis, and visualization. Reusable MATLAB APIs and App… · [Demo](<https://pluze.github.io/LabKit-MATLAB-Workbench/>) |
 | [local-model-playground](<https://github.com/Pluze/local-model-playground>) | Python | A lightweight playground for running local text and image models one at a time. |
 | [local-social-archive](<https://github.com/Pluze/local-social-archive>) | Python | Portable, offline archive toolkit for user-authorized social data |
 | [MarkItDown-Handy](<https://github.com/Pluze/MarkItDown-Handy>) | Python | MarkItDown Handy is a small macOS GUI for batch-converting files to Markdown with Microsoft MarkItDown |
