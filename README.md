@@ -8,17 +8,17 @@ BME PhD student @ Texas A&amp;M · Building research tools, scientific software,
 
 | Date | Repository | Update |
 | :-- | :-- | :-- |
-| 2026-12-16 | [LabKit-MATLAB-Workbench](<https://github.com/Pluze/LabKit-MATLAB-Workbench>) | Merged PR · [feat: simplify workbench navigation and keep frequent actions in view](<https://github.com/Pluze/LabKit-MATLAB-Workbench/pull/131>) |
+| 2026-12-16 | [RadioProbe](<https://github.com/Pluze/RadioProbe>) | Repository update · [Browse changes](<https://github.com/Pluze/RadioProbe/commits/main>) |
+| 2026-12-16 | [LabKit-MATLAB-Workbench](<https://github.com/Pluze/LabKit-MATLAB-Workbench>) | Merged PR · [fix: enforce integration evidence and consolidate agent guidance](<https://github.com/Pluze/LabKit-MATLAB-Workbench/pull/132>) |
 | 2026-12-16 | [ProjectHarness](<https://github.com/Pluze/ProjectHarness>) | Merged PR · [docs: license ProjectHarness under MIT](<https://github.com/Pluze/ProjectHarness/pull/3>) |
-| 2026-12-08 | [pcb](<https://github.com/Pluze/pcb>) | Repository update · [Browse changes](<https://github.com/Pluze/pcb/commits/main>) |
 | 2026-11-27 | [imenlarge](<https://github.com/Pluze/imenlarge>) | Release · [imenlarge 1.0.0](<https://github.com/Pluze/imenlarge/releases/tag/v1.0.0>) |
 | 2026-11-10 | [transcriber](<https://github.com/Pluze/transcriber>) | Release · [v1.3.1](<https://github.com/Pluze/transcriber/releases/tag/v1.3.1>) |
 
 ## Public contributions
 
-Past year · **14 public repositories**
+Past year · **15 public repositories**
 
-**930** commits · **137** pull requests opened
+**937** commits · **138** pull requests opened
 
 Outside my repositories · [xFeny/UserScript](<https://github.com/xFeny/UserScript>)
 
@@ -39,6 +39,7 @@ Outside my repositories · [xFeny/UserScript](<https://github.com/xFeny/UserScri
 | [MarkItDown-Handy](<https://github.com/Pluze/MarkItDown-Handy>) | Python | MarkItDown Handy is a small macOS GUI for batch-converting files to Markdown with Microsoft MarkItDown |
 | [pcb](<https://github.com/Pluze/pcb>) | Python | Reference and experimental KiCad PCB designs with reusable agent workflows |
 | [ProjectHarness](<https://github.com/Pluze/ProjectHarness>) | Python | A portable guide for agents to establish project governance, preserve user decisions, and verify engineering outcomes. |
+| [RadioProbe](<https://github.com/Pluze/RadioProbe>) | Python | USB radio measurements for Seeed XIAO ESP32C6 with native Python and MATLAB clients and local RadioProbe Studio |
 | [scg&#95;studio](<https://github.com/Pluze/scg_studio>) | C++ | Signal acquisition and equipment control software for SCG box |
 | [testini](<https://github.com/Pluze/testini>) | C++ | Learning and trying to use GoogleTest, as well as implementing an ini file reading class. |
 | [transcriber](<https://github.com/Pluze/transcriber>) | Swift | Standalone local high-fidelity transcription for macOS. |
