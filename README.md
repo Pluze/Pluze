@@ -8,8 +8,8 @@ BME PhD student @ Texas A&amp;M · Building research tools, scientific software,
 
 | Date | Repository | Update |
 | :-- | :-- | :-- |
+| 2026-12-24 | [RadioProbe](<https://github.com/Pluze/RadioProbe>) | Merged PR · [Keep a continuous path association with heartbeat, beacon and DHCP observations](<https://github.com/Pluze/RadioProbe/pull/13>) |
 | 2026-12-20 | [LabKit-MATLAB-Workbench](<https://github.com/Pluze/LabKit-MATLAB-Workbench>) | Merged PR · [feat: assemble photographed puzzles, grade challenges and correct disputed joins](<https://github.com/Pluze/LabKit-MATLAB-Workbench/pull/134>) |
-| 2026-12-16 | [RadioProbe](<https://github.com/Pluze/RadioProbe>) | Repository update · [Browse changes](<https://github.com/Pluze/RadioProbe/commits/main>) |
 | 2026-12-16 | [ProjectHarness](<https://github.com/Pluze/ProjectHarness>) | Merged PR · [docs: license ProjectHarness under MIT](<https://github.com/Pluze/ProjectHarness/pull/3>) |
 | 2026-11-27 | [imenlarge](<https://github.com/Pluze/imenlarge>) | Release · [imenlarge 1.0.0](<https://github.com/Pluze/imenlarge/releases/tag/v1.0.0>) |
 | 2026-11-10 | [transcriber](<https://github.com/Pluze/transcriber>) | Release · [v1.3.1](<https://github.com/Pluze/transcriber/releases/tag/v1.3.1>) |
@@ -18,7 +18,7 @@ BME PhD student @ Texas A&amp;M · Building research tools, scientific software,
 
 Past year · **15 public repositories**
 
-**943** commits · **145** pull requests opened
+**960** commits · **158** pull requests opened
 
 Outside my repositories · [xFeny/UserScript](<https://github.com/xFeny/UserScript>)
 
