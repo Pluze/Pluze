@@ -18,7 +18,7 @@ BME PhD student @ Texas A&amp;M · Building research tools, scientific software,
 
 Past year · **15 public repositories**
 
-**987** commits · **169** pull requests opened
+**988** commits · **169** pull requests opened
 
 Outside my repositories · [xFeny/UserScript](<https://github.com/xFeny/UserScript>)
 
@@ -28,7 +28,7 @@ Outside my repositories · [xFeny/UserScript](<https://github.com/xFeny/UserScri
 
 | Repository | Primary language | What it does |
 | :-- | :-- | :-- |
-| [fire-tv-tools](<https://github.com/Pluze/fire-tv-tools>) | Shell | ADB settings utility for TCL 55F35 Fire TV |
+| [fire-tv-tools](<https://github.com/Pluze/fire-tv-tools>) | Python | ADB settings utility for TCL 55F35 Fire TV |
 | [handy-py-tools](<https://github.com/Pluze/handy-py-tools>) | Python | — |
 | [imenlarge](<https://github.com/Pluze/imenlarge>) | Python | A reference-guided image enlargement skill with visual feedback and multiscale consistency checks. |
 | [infinite-snake](<https://github.com/Pluze/infinite-snake>) | TypeScript | Classic Snake on a repeating torus: manual controls, adjustable respawning food, optional autoplay, and live statistics · [Demo](<https://pluze.github.io/infinite-snake/>) |
